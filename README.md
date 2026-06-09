@@ -20,6 +20,8 @@ A responsive Image Gallery built using HTML, CSS, and JavaScript as part of the 
 
 # Live Demo
 
+ https://venkamsettyadilakshmi-star.github.io/CodeAlpha_ImageGallery/
+
 ## Author
 
 Venkamsetty Adilakshmi
